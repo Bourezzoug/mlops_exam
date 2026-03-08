@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = s3://my-bucket-dvc-soufiane/dvc-storage
+    region = eu-west-3
